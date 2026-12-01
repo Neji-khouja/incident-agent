@@ -1,0 +1,5 @@
+# LLM used by the agent
+provider: anthropic
+model: claude-haiku-5-5
+temperature: 0.0
+max_tokens: 2048

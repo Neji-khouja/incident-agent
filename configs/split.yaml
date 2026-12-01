@@ -1,0 +1,5 @@
+# Evaluation split definition
+seed: 42
+train_fraction: 0.6
+val_fraction: 0.2
+test_fraction: 0.2

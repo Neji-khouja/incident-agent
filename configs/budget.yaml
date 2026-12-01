@@ -1,0 +1,3 @@
+# Per-incident cost and tool-call limits
+max_tool_calls: 12
+max_cost_usd: 0.05

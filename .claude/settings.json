@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where pytest *)",
+      "Bash(python -m pip install pytest -q)",
+      "Bash(/c/Users/deadx/anaconda3/python.exe -m pip install -e . --force-reinstall --no-deps -q)"
+    ]
+  }
+}
