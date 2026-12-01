@@ -1,14 +1,11 @@
-"""Fetch the benchmark datasets into data/ (data/ is gitignored)."""
+"""Download the RCAEval dataset into the folder the loader reads (data/ is gitignored)."""
+from huggingface_hub import snapshot_download
 
-from pathlib import Path
+from incident_agent.data.loader import DATA_DIR
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-
-
-def main() -> None:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    raise SystemExit("TODO: implement dataset download")
-
-
-if __name__ == "__main__":
-    main()
+snapshot_download(
+    repo_id="phamquiluan/RCAEval",
+    repo_type="dataset",
+    local_dir=DATA_DIR,
+)
+print("Downloaded to", DATA_DIR)
