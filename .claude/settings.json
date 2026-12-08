@@ -5,7 +5,10 @@
       "Bash(python -m pip install pytest -q)",
       "Bash(/c/Users/deadx/anaconda3/python.exe -m pip install -e . --force-reinstall --no-deps -q)",
       "Bash(git check-ignore *)",
-      "Bash(git checkout *)"
+      "Bash(git checkout *)",
+      "Bash(/c/Users/deadx/anaconda3/envs/incident-agent/python.exe scripts/show_pack.py re2ob_checkoutservice_delay_3)",
+      "Bash(git status *)",
+      "Bash(/c/Users/deadx/anaconda3/envs/incident-agent/python.exe -)"
     ]
   }
 }

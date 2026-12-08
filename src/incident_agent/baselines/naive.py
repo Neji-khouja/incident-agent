@@ -14,8 +14,7 @@ def service_of_columns(inc: Incident, columns: list[str]) -> pd.Series:
     def svc(col: str) -> str:
         return next((s for s in known if col.startswith(s + "_")), col.partition("_")[0])
 
-    return pd.Series({c: svc(c) for c in columns})
-
+    return pd.Series({c: svc(c).replace("-db", "") for c in columns})
 
 def shift_scores(m: pd.DataFrame, inject_time: int) -> pd.Series:
     """How far each metric moved after the fault, in units of its normal variation."""
